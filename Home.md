@@ -16,19 +16,19 @@ Julien Pollart | Zwarmex | [Lien US] | [Lien US]
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : NodeJs
+* Frontend : React
 * ... 
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet](https://recipe-s-app.web.app/)
 
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches](https://github.com/users/Zwarmex/projects/2)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ... 
