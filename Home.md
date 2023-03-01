@@ -11,7 +11,7 @@
 
 ## Description du projet
 
-[Résumé du projet : Besoin, client, cible. Version courte, 2-3 lignes]
+Notre projet est un site codé avec React qui va permettre a des personnes de savoir ce qu'elles doivent acheter et cuisiner sans se casser la tête. Notre cliente est Ysaline, qui a besoin de trouver une motivation pour se lancer dans la cuisine.
 
 ## Technologies choisies
 
