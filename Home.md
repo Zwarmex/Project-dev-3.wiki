@@ -1,11 +1,11 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe 03 - Projet Recipe's App
 
 ## Membres du groupe
 
 Nom | Pseudo Github | US décrite | US implémentée 
 --- | ------------- | ---------- | -------------- 
-Samuel Lambert[nom étud 1] | Samaze123 | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
+Samuel Lambert | Samaze123 | [Lien US] | [Lien US] 
+Julien Pollart | Zwarmex | [Lien US] | [Lien US] 
 [nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
 [nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
 
