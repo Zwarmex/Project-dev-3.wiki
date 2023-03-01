@@ -17,7 +17,6 @@
 
 - Backend: NodeJs
 - Frontend: React
-- ...
 
 ## Site du projet
 
@@ -26,9 +25,8 @@
 ## Liens vers les outils
 
 - [Gestionnaire de tâches](https://github.com/users/Zwarmex/projects/2)
-- [Gestionnaire de temps](https://url_to_fill)
+- [Gestionnaire de temps](https://app.clockify.me/projects/63e125d3565e0848ef9e07b8)
 - [Vidéo de présentation du projet final](https://url_to_fill)
-- ...
 
 # Organisation du groupe
 
