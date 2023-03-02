@@ -10,15 +10,13 @@ Ses droits sont la consultation des différentes fonctionnalités du site, la mo
 
 # User Stories
 
-### [US-1] En tant que visiteur, je veux pouvoir me créer un compte pour utiliser l'application.<br>
-### [US-2] En tant qu'administrateur, je veux gérer les comptes utilisateur connectés pour garantir la sécurité et la qualité de l'application.<br>
-### [US-3]En tant qu'administrateur, je veux pouvoir ajouter, modifier et supprimer les recettes pour maintenir une base de données à jour<br>
-
+### [US-1] En tant qu'administrateur, je veux gérer les comptes utilisateur connectés pour garantir la sécurité et la qualité de l'application.<br>
+### [US-2]En tant qu'administrateur, je veux pouvoir ajouter, modifier et supprimer les recettes pour maintenir une base de données à jour<br>
+### [US-3] En tant que visiteur, je veux pouvoir me créer un compte pour utiliser l'application.<br>
 ### [US-4] En tant que visiteur, je veux pouvoir voir les recettes les plus populaires sur la page 'Market Place'.<br>
 ### [US-5]En tant qu'utilisateur connecté, je veux pouvoir consulter mon historique de recettes pour savoir quoi préparer la prochaine fois.<br>
 ### [US-6] En tant qu'utilisateur connecté, je veux pouvoir me connecter à mon compte pour accéder à mes informations ainsi que de les modifier.<br>
 ### [US-7]En tant qu'utilisateur connecté, je veux pouvoir planifier mes repas à l'avance en enregistrant les recettes que je souhaite préparer dans un calendrier.<br>
-
 ### [US-8] En tant qu'utilisateur connecté, je veux pouvoir ajouter des amis pour partager mes recettes préférées avec eux.<br>
 ### [US-9] En tant qu'utilisateur connecté, je veux pouvoir ajouter des recettes à mes favoris pour les retrouver plus facilement plus tard.<br>
 ### [US-10] En tant qu’utilisateur connecté, je veux pouvoir consulter le profil d’autres membres de la communauté afin de voir leurs recettes favorites et de voir leurs informations.<br>
