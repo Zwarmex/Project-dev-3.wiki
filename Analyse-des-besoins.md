@@ -11,19 +11,16 @@ Elle adore cuisiner, mais n'a pas toujours le temps d'explorer de nouvelles rece
 De plus, elle aimerait aussi pouvoir organiser ses courses plus facilement en fonction des recettes choisies.<br> 
 
 3. Description du besoin
-
 Notre client demande que son site web permette à l'utilisateur de parcourir de multiples recettes rangées en catégorie(déjeuner, dessert, repas)<br>
 Elle demande également à ce que l'utilisateur puisse créer une liste de recette, qu'une roue affiche ces différentes recettes et que l'utilisateur puisse la faire tourner pour en choisir une au hasard.<br>
 
 4. Objectif / valeur ajoutée du projet pour le client
-
 Notre but est que l'utlisateur puisse naviguer entre différentes recettes et profils, consulter les étapes de préparation, ajouter des recettes en favoris, et également tirer une roue pour une choisir une au hasard.<br>
 
 Notre projet devra également se démarquer de part sa simplicité d'utilisation ainsi que son ergonomie adaptée aux photosensibles et daltoniens.
 
 
 5. Contraintes
-
 Le client veut la création d'un site web, dans des tons associés à une palette de couleurs prédéfinie.<br>
 Différentes images ont également été mises à disposition pour le fond des différentes pages du site, le client nous laisse le choix dans ce lot.<br>
 
