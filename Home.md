@@ -6,7 +6,7 @@
 | -------------- | ------------- | ---------- | --------------- |
 | Samuel Lambert | Samaze123     | [Lien US]  | [Lien US]       |
 | Julien Pollart | Zwarmex       | [Lien US]  | [Lien US]       |
-| [nom étud 3]   | [pseudo]      | [Lien US]  | [Lien US]       |
+| Gaëtan Crabeels| Hellisse      | [Lien US]  | [Lien US]       |
 | [nom étud 4]   | [pseudo]      | [Lien US]  | [Lien US]       |
 
 ## Description du projet
