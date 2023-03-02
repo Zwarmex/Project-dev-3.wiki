@@ -1,18 +1,38 @@
 # Description générale du projet
 
 1. Contexte
+Dans le cadre de nos études, nous sommes amenés à réaliser un projet informatique.<br>
+Après avoir exploré différentes pistes, notre choix s'est porté sur un site web du nom de Rytür.<br>
+Son but est d'aider l'utilisateur dans le domaine de la cuisine.<br>
 
 2. Présentation du client et de son domaine d'activité
+Notre cliente s'appelle Ysaline Molle, gestionnaire de dossier en Ressources Humaines.<br>
+Elle adore cuisiner, mais n'a pas toujours le temps d'explorer de nouvelles recettes.<br>
+De plus, elle aimerait aussi pouvoir organiser ses courses plus facilement en fonction des recettes choisies.<br> 
 
 3. Description du besoin
 
+Notre client demande que son site web permette à l'utilisateur de parcourir de multiples recettes rangées en catégorie(déjeuner, dessert, repas)<br>
+Elle demande également à ce que l'utilisateur puisse créer une liste de recette, qu'une roue affiche ces différentes recettes et que l'utilisateur puisse la faire tourner pour en choisir une au hasard.<br>
+
 4. Objectif / valeur ajoutée du projet pour le client
+
+Notre but est que l'utlisateur puisse naviguer entre différentes recettes et profils, consulter les étapes de préparation, ajouter des recettes en favoris, et également tirer une roue pour une choisir une au hasard.<br>
+
+Notre projet devra également se démarquer de part sa simplicité d'utilisation ainsi que son ergonomie adaptée aux photosensibles et daltoniens.
+
 
 5. Contraintes
 
+Le client veut la création d'un site web, dans des tons associés à une palette de couleurs prédéfinie.<br>
+Différentes images ont également été mises à disposition pour le fond des différentes pages du site, le client nous laisse le choix dans ce lot.<br>
+
 # Contacts avec le client
+Les contacts avec le client se font via Discord ou entrevue.<br>
+Après plusieurs entrevues pendant la semaine du 20/02 pour discuter de l'ergonomie du site, les rendez-vous ont été fixe à hauteur d'une fois par semaine.<br>
 
 1. Organisation des interactions
+Le client regarde le travail effectué en fonction de son feedback, par la présentation du site ou de maquettes, et nous discutons des éventuels changements à faire afin que le site corresponde au mieux à ses besoins.
 
 2. Compte-rendu des contacts avec le client
 
@@ -21,9 +41,9 @@
 
 | Date         | Eléments discutés     | Feedback du client |
 |--------------|-----------------------|--------------------|
-|              |                       |                    |
-|              |                       |                    |
-|              |                       |                    |
+| 20/02             |   Présentation du prototype ergonomique du site|Design en accord avec le thème mais couleurs trop vives|
+| 23/02             |   Discussion des nouvelles couleurs à utiliser par le biais de palettes|Orientation vers des palettes de couleurs plus douces|
+| 25/02             |   Réalisation de maquettes Figma afin d'orienter l'équipe informatique|Demande d'utiliser les dites maquettes|
 
 
 
