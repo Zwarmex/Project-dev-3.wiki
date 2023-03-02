@@ -1,18 +1,31 @@
 # Liste des utilisateurs
 
-* Administrateur : [Explication du métier]
+* Administrateur : Personne responsable de la maintenance du site web possédant l'ensemble des privilèges et droits nécessaires à celle-ci.<br>
 
-* Utilisateur enregistré : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Utilisateur : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
+* Utilisateur enregistré : Utilisateur, une fois qu'il a entré un identifiant et un mot de passe corrects.<br>
+Ses droits sont la consultation des différentes fonctionnalités du site, la modification de ses propres informations personnelles, ainsi que la création d'une liste de course et reçu de cette même liste sous forme de mail.<br>
+
+* Utilisateur : Utilisateur en tant que simple visiteur non-enregistré sur le site, il possède le droit de s'inscrire ou s'enregistrer ainsi que de pouvoir nous contacter.<br>
 
 # User Stories
 
-[A TRIER PAR PRIORITE]
+[US-1] En tant que visiteur, je veux pouvoir me créer un compte pour utiliser l'application.<br>
+[US-2] En tant qu'utilisateur connecté, je veux pouvoir me connecter à mon compte pour accéder à mes informations ainsi que de les modifier.<br>
+[US-3] En tant qu’utilisateur connecté, je veux pouvoir consulter le profil d’autres membres de la communauté afin de voir leurs recettes favorites et de voir leurs informations.<br>
+[US-4] En tant qu'utilisateur connecté, je veux pouvoir ajouter des amis pour partager mes recettes préférées avec eux.<br>
+[US-5] En tant que visiteur, je veux pouvoir voir les recettes les plus populaires sur la page 'Market Place'.<br>
+[US-6] En tant qu'utilisateur connecté, je veux pouvoir ajouter des recettes à mes favoris pour les retrouver plus facilement plus tard.<br>
+[US-7]En tant qu'utilisateur connecté, je veux pouvoir créer des recettes pour les partager avec mes amis et la communauté.<br>
+[US-8]En tant qu'utilisateur connecté, je veux pouvoir laisser des commentaires et un avis noté sur les recettes que j'ai testées pour partager mes impressions avec la communauté.<br>
+[US-9]En tant que visiteur, je veux pouvoir rechercher des recettes en utilisant des mots-clés pour trouver des recettes correspondantes à mes goûts.<br>
+[US-10] En tant qu'utilisateur connecté, je veux pouvoir classer les recettes en fonction de leur difficulté, de leur temps de préparation, etc. pour trouver des recettes adaptées à mes besoins.<br>
+[US-11] En tant qu'utilisateur connecté, je veux pouvoir créer des listes de courses à partir des ingrédients des recettes pour me faciliter la vie lors de mes achats.
+[US-12] En tant qu'administrateur, je veux pouvoir gérer les comptes utilisateur connectés pour garantir la sécurité et la qualité de l'application.<br>
+[US-13] En tant qu'administrateur, je veux pouvoir modérer les commentaires et les recettes soumis pour garantir le respect des règles de la communauté.<br>
+[US-14]En tant qu'administrateur, je veux pouvoir ajouter, modifier et supprimer les recettes pour maintenir une base de données de recettes à jour et complète.<br>
+[US-15]En tant qu'utilisateur connecté, je veux pouvoir consulter mon historique de recettes pour savoir quoi préparer la prochaine fois.<br>
+[US-16]En tant qu'utilisateur connecté, je veux pouvoir planifier mes repas à l'avance en enregistrant les recettes que je souhaite préparer dans un calendrier.<br>
+[US-17]En tant qu'utilisateur connecté, je veux pouvoir recevoir des notifications pour me rappeler de préparer les ingrédients pour mes prochains repas.<br>
+[US-18]En tant qu'utilisateur connecté, je veux pouvoir découvrir des recettes en fonction de mes restrictions alimentaires.<br>
 
-[Pour les US persos : Indiquer le nom de l'étudiant responsable]
-
-1. [En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue]](https://github.com/EphecLLN/Dev-Web-2022/wiki/US-X-:-En-tant-que-%5B...%5D-je-souhaite-%5B...%5D-afin-de-%5B...%5D--(Template)) 
-2. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-3. En tant que [utilisateur], je souhaite [action] afin de [objectif / valeur obtenue] 
-4. ... 
