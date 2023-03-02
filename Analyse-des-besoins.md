@@ -16,8 +16,7 @@ Elle demande également à ce que l'utilisateur puisse créer une liste de recet
 
 4. Objectif / valeur ajoutée du projet pour le client
 Notre but est que l'utlisateur puisse naviguer entre différentes recettes et profils, consulter les étapes de préparation, ajouter des recettes en favoris, et également tirer une roue pour une choisir une au hasard.<br>
-
-Notre projet devra également se démarquer de part sa simplicité d'utilisation ainsi que son ergonomie adaptée aux photosensibles et daltoniens.
+Notre projet devra également se démarquer de part sa simplicité d'utilisation ainsi que son ergonomie adaptée aux photosensibles et daltoniens.<br>
 
 
 5. Contraintes
