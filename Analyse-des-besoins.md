@@ -58,13 +58,14 @@ Du coté UI, les besoins sont tournés vers les personnes photosensibles ou dalt
 ## 2. Design 
 
 
-Contraintes sur la forme du site, sur bases des maquettes figma ci-dessous:
-Estéthique recherché :
+### Contraintes sur la forme du site, sur bases des maquettes figma ci-dessous:
+### Estéthique recherché :
 ![image](https://user-images.githubusercontent.com/92713802/222396913-a1baa29d-6b75-4158-8f2b-6e46e256f52d.png)
-Fonctionnalitées recherchées :
+![image](https://user-images.githubusercontent.com/92713802/222397324-f86a9718-5f9a-48c1-8b72-d59972337197.png)
+### Fonctionnalitées recherchées :
 ![image](https://user-images.githubusercontent.com/92713802/222397056-760587b2-05b4-4f93-96ab-d4cbeb3f9020.png)
 
-Les différents fonds disponibles:
+### Les différents fonds disponibles:
 
 
 <img src="https://user-images.githubusercontent.com/92713802/222373885-920f7970-fd87-4f60-9b21-f43b04a86ba5.png" width="300" height="300">
