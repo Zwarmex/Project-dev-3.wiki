@@ -57,8 +57,14 @@ Utilisation de symboles et motifs, afin d'avoir un site visuellement plus parlan
 Du coté UI, les besoins sont tournés vers les personnes photosensibles ou daltonienne, afin que le site puisse leur convenir, des couleurs douces seront utilisées ainsi qu'une mode nocturne (afin de réduire les lumières bleues) et un mode gérant le contraste entre les couleurs pour les daltoniens.<br>
 ## 2. Design 
 
-[Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
+Contraintes sur la forme du site, sur bases des maquettes figma ci-dessous:
+[]https://www.figma.com/file/qoRNiJT9lW2Oo6SENmHYI8/Ryt%C3%BCr-(Ink)?node-id=27%3A11&t=GKuypeOVMGF1vIMK-1
+
+Les différents fonds disponibles:
 
 <img src="https://user-images.githubusercontent.com/92713802/222368814-925e25e9-ae9f-4767-bc99-b7f577ccbb75.png" width="300" height="300">
 <img src="https://user-images.githubusercontent.com/92713802/222368507-a19eec9e-f223-44cb-9e67-e9a955cccc24.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/92713802/222372242-9e033380-95d7-46a3-8c5a-c65d0845908b.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/92713802/222372259-0c9831bc-9052-4f38-a95e-b272c3c10b0a.png" width="300" height="300">
+
