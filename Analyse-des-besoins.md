@@ -31,8 +31,10 @@ Après plusieurs entrevues pendant la semaine du 20/02 pour discuter de l'ergono
 Le client regarde le travail effectué en fonction de son feedback, par la présentation du site ou de maquettes, et nous discutons des éventuels changements à faire afin que le site corresponde au mieux à ses besoins.
 
 ## 2. Compte-rendu des contacts avec le client
-
+Le client a des besoins très précis en  matière de couleurs et de design.<br>
+Les fonctionnalités proposées ont été acceptées, sans contrainte sur le language ou la méthode.<br>
 ## 3. Compte-rendu des contacts avec le client
+Le client nous a fourni des maquettes Figma, nous permettant de reprendre ses images à la source pour le fond du site, mais aussi de reprendre les codes hexadécimaux des couleurs utilisées, ainsi que les effets appliqués.<br>
 
 
 | Date         | Eléments discutés     | Feedback du client |
@@ -48,11 +50,15 @@ Le client regarde le travail effectué en fonction de son feedback, par la prés
 # Conception de l'UI
 
 ## 1. Présentation des principes de conception UI/UX 
+Tout d'abord, du côté UX, nous avons associé une fonctionnalité principale par page du site web.<br>
+De plus, une barre de navigation dynamique facilitera l'expérience utilisateur en s'adaptant à sa position dans notre site.<br>
+Utilisation de symboles et motifs, afin d'avoir un site visuellement plus parlant.<br>
 
-[Explication de l'ergonomie de votre interface utilisateur, en référence aux principes vus au cours théorique]
-
+Du coté UI, les besoins sont tournés vers les personnes photosensibles ou daltonienne, afin que le site puisse leur convenir, des couleurs douces seront utilisées ainsi qu'une mode nocturne (afin de réduire les lumières bleues) et un mode gérant le contraste entre les couleurs pour les daltoniens.<br>
 ## 2. Design 
 
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 
+![image](https://user-images.githubusercontent.com/92713802/222368507-a19eec9e-f223-44cb-9e67-e9a955cccc24.png)
+![image](https://user-images.githubusercontent.com/92713802/222368814-925e25e9-ae9f-4767-bc99-b7f577ccbb75.png)
