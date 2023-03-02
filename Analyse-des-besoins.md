@@ -60,5 +60,5 @@ Du coté UI, les besoins sont tournés vers les personnes photosensibles ou dalt
 [Contraintes/choix du client, maquettes du site, polices/palettes choisies, ...] 
 
 
-<img src="https://user-images.githubusercontent.com/92713802/222368814-925e25e9-ae9f-4767-bc99-b7f577ccbb75.png" width="200" height="200">
-<img src="https://user-images.githubusercontent.com/92713802/222368507-a19eec9e-f223-44cb-9e67-e9a955cccc24.png" width="200" height="200">
+<img src="https://user-images.githubusercontent.com/92713802/222368814-925e25e9-ae9f-4767-bc99-b7f577ccbb75.png" width="300" height="300">
+<img src="https://user-images.githubusercontent.com/92713802/222368507-a19eec9e-f223-44cb-9e67-e9a955cccc24.png" width="300" height="300">
