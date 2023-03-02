@@ -62,7 +62,6 @@ Contraintes sur la forme du site, sur bases des maquettes figma ci-dessous:
 []https://www.figma.com/file/qoRNiJT9lW2Oo6SENmHYI8/Ryt%C3%BCr-(Ink)?node-id=27%3A11&t=GKuypeOVMGF1vIMK-1
 
 Les différents fonds disponibles:
-![berries-2277 1](https://user-images.githubusercontent.com/92713802/222373885-920f7970-fd87-4f60-9b21-f43b04a86ba5.png)
 
 
 <img src="https://user-images.githubusercontent.com/92713802/222373885-920f7970-fd87-4f60-9b21-f43b04a86ba5.png" width="300" height="300">
