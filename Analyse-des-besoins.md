@@ -59,7 +59,10 @@ Du coté UI, les besoins sont tournés vers les personnes photosensibles ou dalt
 
 
 Contraintes sur la forme du site, sur bases des maquettes figma ci-dessous:
-[]https://www.figma.com/file/qoRNiJT9lW2Oo6SENmHYI8/Ryt%C3%BCr-(Ink)?node-id=27%3A11&t=GKuypeOVMGF1vIMK-1
+Estéthique recherché :
+![image](https://user-images.githubusercontent.com/92713802/222396913-a1baa29d-6b75-4158-8f2b-6e46e256f52d.png)
+Fonctionnalitées recherchées :
+![image](https://user-images.githubusercontent.com/92713802/222397056-760587b2-05b4-4f93-96ab-d4cbeb3f9020.png)
 
 Les différents fonds disponibles:
 
