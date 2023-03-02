@@ -1,12 +1,12 @@
 # Liste des utilisateurs
 
-* Administrateur : Personne responsable de la maintenance du site web possédant l'ensemble des privilèges et droits nécessaires à celle-ci.<br>
+## Administrateur : Personne responsable de la maintenance du site web possédant l'ensemble des privilèges et droits nécessaires à celle-ci.<br>
 
 
-* Utilisateur enregistré : Utilisateur, une fois qu'il a entré un identifiant et un mot de passe corrects.<br>
+## Utilisateur enregistré : Utilisateur, une fois qu'il a entré un identifiant et un mot de passe corrects.<br>
 Ses droits sont la consultation des différentes fonctionnalités du site, la modification de ses propres informations personnelles, ainsi que la création d'une liste de course et reçu de cette même liste sous forme de mail.<br>
 
-* Utilisateur : Utilisateur en tant que simple visiteur non-enregistré sur le site, il possède le droit de s'inscrire ou s'enregistrer ainsi que de pouvoir nous contacter.<br>
+## Utilisateur : Utilisateur en tant que simple visiteur non-enregistré sur le site, il possède le droit de s'inscrire ou s'enregistrer ainsi que de pouvoir nous contacter.<br>
 
 # User Stories
 
