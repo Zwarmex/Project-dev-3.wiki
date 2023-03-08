@@ -39,9 +39,15 @@ le frontend et backend.
 
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
-# Base de données : [Technologie choisie]
+# Base de données : Firebase
 
 1. Justification du choix 
+
+- Firebase est une plateforme facile à utiliser qui ne nécessite pas de compétences techniques avancées. Elle dispose d'une interface utilisateur simple pour la gestion des bases de données. 
+- Il utilise une base de données en temps réel, ce qui permet aux données de se synchroniser instantanément entre les clients et le serveur, sans avoir à recharger la page.
+- Il est également très évolutif et peut facilement gérer de nombreux utilisateurs et requêtes.
+- Les options de sécurité intégrées, telles que l'authentification des utilisateurs et les règles de sécurité, permettent de sécuriser les données stockées dans la base de données.
+- Enfin, Firebase est intégré avec d'autres services Google tels que Google Analytics, AdMob et Google Cloud Storage, ce qui facilite l'analyse des données et la gestion des fichiers.
 
 2. Diagrammes
 
