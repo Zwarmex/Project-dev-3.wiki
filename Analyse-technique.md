@@ -20,8 +20,6 @@ l'application. En raison de la popularité de JavaScript,il existe une grande co
 - En utilisant nodejs, on peut diminuer le temps de développement nécessaire par le fait que le code JavaScript peut être partagé entre
 le frontend et backend.
 
-[Source : https://webvision360.com/blog/technologies-web-developpement/agence-node-js ]
-
 2. Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
@@ -65,8 +63,6 @@ Cela signifie que les mises à jour sont plus rapides et plus efficaces, ce qui 
 Cela nous donne plus de liberté pour concevoir notre application selon nos besoins.
 - React a une grande communauté de dévoloppeurs. ce qui fait qu'il y a beaucoup de ressources disponibles.
 - React utilise du HTML et du Javascript
-
-[Source : https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/ ]
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
