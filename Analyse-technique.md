@@ -6,17 +6,24 @@
 
 # Backend
 
-**[Technologie choisie]**
+**NodeJs**
 
 1. Justification du choix 
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+1. NodeJs a l'avantage d'avoir la possibilité d'executer plusieurs requetes vers le serveur simultanément
+ce qui fait qu'il est capable de gérer un grand nombre de requete sans avoir a attendre qu'une requete lancée
+précédemment soit terminée
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+2. Cet avantage cité précedemment et couplé a la légérté de NodeJS nous permet d'avoir une excellente performance.
+
+3. De nombreuses bibliothèques open-source sont disponibles pour les développeurs qui souhaitent créer des applications 
+web avec Node.js. En utilisant JavaScript, un développeur peut facilement concevoir à la fois le frontend et le backend de 
+l'application. En raison de la popularité de JavaScript,il existe une grande communauté de développeurs travaillant sur la création de nouveaux modules pour cette plateforme.
+
+4.En utilisant nodejs, on peut diminuer le temps de développement nécessaire par le fait que le code JavaScript peut être partagé entre
+le frontend et backend.
+
+[Source : https://webvision360.com/blog/technologies-web-developpement/agence-node-js ]
 
 2. Organisation du code
 
