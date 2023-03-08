@@ -10,17 +10,14 @@
 
 1. Justification du choix 
 
-1. NodeJs a l'avantage d'avoir la possibilité d'executer plusieurs requetes vers le serveur simultanément
+- NodeJs a l'avantage d'avoir la possibilité d'executer plusieurs requetes vers le serveur simultanément
 ce qui fait qu'il est capable de gérer un grand nombre de requete sans avoir a attendre qu'une requete lancée
 précédemment soit terminée
-
-2. Cet avantage cité précedemment et couplé a la légérté de NodeJS nous permet d'avoir une excellente performance.
-
-3. De nombreuses bibliothèques open-source sont disponibles pour les développeurs qui souhaitent créer des applications 
+- Cet avantage cité précedemment et couplé a la légérté de NodeJS nous permet d'avoir une excellente performance.
+- De nombreuses bibliothèques open-source sont disponibles pour les développeurs qui souhaitent créer des applications 
 web avec Node.js. En utilisant JavaScript, un développeur peut facilement concevoir à la fois le frontend et le backend de 
 l'application. En raison de la popularité de JavaScript,il existe une grande communauté de développeurs travaillant sur la création de nouveaux modules pour cette plateforme.
-
-4.En utilisant nodejs, on peut diminuer le temps de développement nécessaire par le fait que le code JavaScript peut être partagé entre
+- En utilisant nodejs, on peut diminuer le temps de développement nécessaire par le fait que le code JavaScript peut être partagé entre
 le frontend et backend.
 
 [Source : https://webvision360.com/blog/technologies-web-developpement/agence-node-js ]
@@ -56,9 +53,20 @@ le frontend et backend.
 
 # Frontend 
 
-**[Technologie(s) choisie(s)]**
+**React**
 
 1. Justification du choix du framework JS
+
+- React utilise une architecture basée sur les composants qui permet de créer des interfaces utilisateur modulaires et réutilisables. 
+Cela permet d'économiser du temps et des ressources de développement en évitant de réécrire du code.
+- React utilise une technique appelée Virtual DOM pour minimiser les manipulations du DOM, ce qui améliore considérablement les performances de l'application. 
+Cela signifie que les mises à jour sont plus rapides et plus efficaces, ce qui est particulièrement important pour les applications qui doivent être hautement réactives.
+- React est une bibliothèque plutôt qu'un framework, ce qui signifie qu'elle peut être utilisée avec n'importe quelle autre bibliothèque ou framework de votre choix. 
+Cela nous donne plus de liberté pour concevoir notre application selon nos besoins.
+- React a une grande communauté de dévoloppeurs. ce qui fait qu'il y a beaucoup de ressources disponibles.
+- React utilise du HTML et du Javascript
+
+[Source : https://mobiskill.fr/blog/conseils-emploi-tech/pourquoi-utiliser-react-pour-le-developpement-web-en-2022/ ]
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
