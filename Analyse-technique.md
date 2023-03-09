@@ -36,6 +36,10 @@ le frontend et backend.
 
 [Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
+Nous avons décidé de choisir Node.js comme API en utilisant son module Express nous permettant de mettre rapidemment en place notre service.
+
+Express remplit nos besoins en terme de rapidité et simplicité car notre projet ne comportera pas de requête complexe nécessitant des modules plus complémentaires.
+
 [Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
 
 # Base de données : Firebase
