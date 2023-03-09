@@ -78,8 +78,7 @@ Cela nous donne plus de liberté pour concevoir notre application selon nos beso
 
 4. Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
-
+![image](https://user-images.githubusercontent.com/92713802/223956096-fca30e97-c730-4aca-b809-564a3e7ddb2f.png)
 5.  Fonctionnement
 
 [Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
