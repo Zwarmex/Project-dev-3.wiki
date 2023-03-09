@@ -21,7 +21,7 @@ le frontend et backend.
 
 2. Organisation du code
 
-[[Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]](https://github.com/Zwarmex/Project-dev-3)
+https://github.com/Zwarmex/Project-dev-3
 
 3. Diagramme de classes UML
 
