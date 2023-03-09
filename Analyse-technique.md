@@ -64,7 +64,7 @@ le frontend et backend.
 Cela permet d'économiser du temps et des ressources de développement en évitant de réécrire du code.
 - React utilise une technique appelée Virtual DOM pour minimiser les manipulations du DOM, ce qui améliore considérablement les performances de l'application. 
 Cela signifie que les mises à jour sont plus rapides et plus efficaces, ce qui est particulièrement important pour les applications qui doivent être hautement réactives.
-- React est une bibliothèque plutôt qu'un framework, ce qui signifie qu'elle peut être utilisée avec n'importe quelle autre bibliothèque ou framework de votre choix. 
+- React est une bibliothèque plutôt qu'un framework, ce qui signifie qu'elle peut être utilisée avec n'importe quelle autre bibliothèque ou framework. 
 Cela nous donne plus de liberté pour concevoir notre application selon nos besoins.
 - React a une grande communauté de dévoloppeurs. ce qui fait qu'il y a beaucoup de ressources disponibles.
 - React utilise du HTML et du Javascript
