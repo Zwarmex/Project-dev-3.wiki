@@ -3,8 +3,6 @@
 * Pour les fonctionnalité du site : https://www.figma.com/file/PJDTq558YI7XmhQm3XnVbd/Maquette-de-l'app?t=NkiRRzDNPl91K1gW-6
 * Pour le style du frontend : https://www.figma.com/file/XTbHh5WjzaEi5dewvkypk5/Ryt%C3%BCr-(Fruit)?t=NkiRRzDNPl91K1gW-6
 
-[Explication textuelle du schéma]
-
 # Backend
 
 **NodeJs**
