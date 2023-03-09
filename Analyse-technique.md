@@ -26,6 +26,8 @@ le frontend et backend.
 3. Diagramme de classes UML
 
 [Diagramme de classes] 
+![image](https://user-images.githubusercontent.com/92597536/223971524-8f32bf8f-8341-4b66-a270-eb74270859ee.png)
+
 [Explication textuelle du diagramme de classes]
 
 4. Fonctionnement
