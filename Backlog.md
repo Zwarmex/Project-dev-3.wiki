@@ -19,7 +19,7 @@
 ### [US-4]En tant qu'utilisateur connecté, je veux pouvoir consulter mon historique de recettes pour savoir quoi préparer la prochaine fois.<br>
 ### [US-5] En tant qu'utilisateur connecté, je veux pouvoir planifier mes repas à l'avance en enregistrant les recettes que je souhaite préparer dans un calendrier.<br>
 ### [US-6]En tant qu'utilisateur connecté, je veux pouvoir découvrir des recettes en fonction de mes restrictions alimentaires.<br>
-### [US-7] En tant qu'utilisateur connecté, je veux pouvoir ajouter des recettes à mes favoris pour les retrouver plus facilement plus tard.<br>
+### [[US-7]En tant qu'utilisateur connecté, je veux pouvoir créer des recettes pour les partager avec mes amis et la communauté ](https://github.com/Zwarmex/Project-dev-3/issues/6)
 ### [US-8] En tant qu’utilisateur connecté, je veux pouvoir consulter le profil d’autres membres de la communauté afin de voir leurs recettes favorites et de voir leurs informations.<br>
 ### [US-9]En tant qu'utilisateur connecté, je veux pouvoir créer des recettes pour les partager avec mes amis et la communauté.<br>
 ### [US-10]En tant qu'utilisateur connecté, je veux pouvoir rechercher des recettes en utilisant des mots-clés pour trouver des recettes correspondantes à mes goûts.<br>
