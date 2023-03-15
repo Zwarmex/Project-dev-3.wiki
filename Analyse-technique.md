@@ -86,6 +86,8 @@ Cela nous donne plus de liberté pour concevoir notre application selon nos beso
 
 2. Justification du choix pour la mise en oeuvre du CSS (Framework?)
 
+Notre choix de ne pas utiliser de framework CSS s'explique par plusieurs raisons. Tout d'abord, nous avons utilisé Figma pour la conception des maquettes, ce qui nous a permis de récupérer facilement le CSS des éléments graphiques créés. Ensuite, en évitant d'utiliser un framework, nous avons pu produire un code CSS plus léger, ce qui contribue à une meilleure performance de l'application. Enfin, cela nous a également permis de mieux comprendre le fonctionnement du CSS et d'adapter notre code en fonction de nos besoins spécifiques.
+
 3. Organisation du code
 
 Le dossier public contient le fichier index.html ainsi que le fichier manifest.json et le fichier robots.txt. L'index.html est le point d'entrée de l'application et contient une div avec l'ID "root" qui est utilisée pour injecter l'application React. Le fichier manifest.json contient des informations sur l'application telles que son nom, son icône, etc. Le fichier robots.txt est utilisé pour indiquer aux robots d'exploration web comment naviguer sur le site.
@@ -104,4 +106,8 @@ Le dossier assets contient tous les fichiers nécessaires à la conception de l'
 ![image](https://user-images.githubusercontent.com/92713802/223956096-fca30e97-c730-4aca-b809-564a3e7ddb2f.png)
 5.  Fonctionnement
 
-[Explication du fonctionnement du frontend depuis une action utilisateur (clic sur un bouton, envoi de formulaire, ...) jusqu'à l'affichage du résultat. Prendre comme illustration une action qui nécessite un échange avec le backend]
+Lorsqu'on clique sur le bouton "déja un compte" pour passer de la page d'inscription à la page de connexion (ou "créer un compte" pour l'inverse), cela déclenche une action au niveau du site web. Cette action est détectée par le frontend du site web.
+
+Le frontend envoie ensuite une requête au backend du site web. La requête du frontend demande au backend de changer de page.
+
+Le backend traite cette requête et renvoie une réponse au frontend pour lui indiquer quelle page afficher. Le frontend reçoit cette réponse et affiche la page correspondante à l'utilisateur.
