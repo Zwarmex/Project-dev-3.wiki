@@ -25,7 +25,7 @@ le frontend et backend.
 
 Notre backend est organisé de la manière suivante : nous avons un dossier "src" contenant un fichier "App.js" qui est le point d'entrée de notre application backend. Les fichiers backend sont répartis dans différents dossiers en fonction de leur rôle dans l'application.
 
-Dans le dossier "pages", nous avons des fichiers "index.js" qui exportent différents composants de pages, tels que la page de connexion ("LoginPage"), la page de marché ("MarketPage"), la page d'accueil ("HomePage"), la page de roue de la fortune ("WheelPage") et la page de calendrier ("CalendarPage"). Les fichiers "index.js" dans les dossiers "containers" et "components" suivent le même modèle que celui décrit pour le dossier "pages". 
+Dans le dossier "pages", nous avons un fichiers "index.js" qui exporte différents composants de pages, tels que la page de connexion ("LoginPage"), la page de marché ("MarketPage"), la page d'accueil ("HomePage"), la page de roue de la fortune ("WheelPage") et la page de calendrier ("CalendarPage"). Les fichiers "index.js" dans les dossiers "containers" et "components" suivent le même modèle que celui décrit pour le dossier "pages". 
 
 Ces fichiers exportent des composants React qui sont utilisés par le frontend pour interagir avec le backend. 
 
@@ -33,15 +33,19 @@ Ces fichiers exportent des composants React qui sont utilisés par le frontend p
 
 ![image](https://user-images.githubusercontent.com/92597536/223971524-8f32bf8f-8341-4b66-a270-eb74270859ee.png)
 
-Nous avons 3 classes uml, une classe pour les users (nom,prénom,abilité) , une classe recipes (nom,étapes,nombre de personne, temps et difficulté) pour les recettes et une classe ingredients (nom), chacune liés a une autre, la classe users est en relation avec la classe recipes parce que l'utilisateur met une recette dans ses favoris, la recette elle meme est liés a la classe ingredients, car chaque recette contient des ingrédients.
+Notre application comprend trois classes UML : la première classe est la classe "Users" qui représente les utilisateurs de l'application. Elle contient les attributs suivants : nom, prénom et capacité.
+
+La deuxième classe est la classe "Recipes" qui représente les recettes de cuisine. Elle contient les attributs suivants : nom, étapes, nombre de personnes, temps et difficulté. Cette classe est liée à la classe "Users" car chaque utilisateur peut ajouter une recette à ses favoris. De plus, la classe "Recipes" est également liée à la classe "Ingredients" car chaque recette contient des ingrédients.
+
+La troisième classe est la classe "Ingredients" qui représente les ingrédients utilisés dans les recettes. Elle contient uniquement un attribut "nom".
 
 4. Fonctionnement
 
-[Explication du fonctionnement du backend.  Par exemple : Explication du "voyage" d'une requête entre la réception de la requête sur une route donnée et l'envoi d'une réponse]
+Lorsqu'un utilisateur effectue une action, par exemple en cliquant sur un lien, une requête est envoyée à notre serveur via une URL spécifique correspondant à une route de notre backend.
+
+Notre serveur reçoit et analyse la requête pour déterminer quelle action doit être effectuée. Pour cela, nous interrogeons une base de données ou exécutons des scripts pour traiter la demande du client. Ensuite, nous générons une réponse adaptée en fonction de la requête, qui peut être du HTML, du JSON ou tout autre format de données.
 
 # API
-
-[Explication des choix de conception de l'API : Principes de nommage, technologie utilisée, outils,...]
 
 Nous avons décidé de choisir Node.js comme API en utilisant son module Express nous permettant de mettre rapidemment en place notre service.
 
