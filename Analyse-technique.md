@@ -25,10 +25,9 @@ le frontend et backend.
 
 3. Diagramme de classes UML
 
-[Diagramme de classes] 
 ![image](https://user-images.githubusercontent.com/92597536/223971524-8f32bf8f-8341-4b66-a270-eb74270859ee.png)
 
-[Explication textuelle du diagramme de classes]
+Nous avons 3 classes uml, une classe pour les users (nom,prénom,abilité) , une classe recipes (nom,étapes,nombre de personne, temps et difficulté) pour les recettes et une classe ingredients (nom), chacune liés a une autre, la classe users est en relation avec la classe recipes parce que l'utilisateur met une recette dans ses favoris, la recette elle meme est liés a la classe ingredients, car chaque recette contient des ingrédients.
 
 4. Fonctionnement
 
