@@ -30,5 +30,5 @@
 ### [[US-15]En tant qu'utilisateur connecté, je veux pouvoir consulter mon historique de recettes pour savoir quoi préparer la prochaine fois.](https://github.com/Zwarmex/Project-dev-3/issues/15)
 ### [[US-16]En tant qu'utilisateur connecté, je veux pouvoir planifier mes repas à l'avance en enregistrant les recettes que je souhaite préparer dans un calendrier.](https://github.com/Zwarmex/Project-dev-3/issues/18)
 ### [[US-17]En tant qu'utilisateur connecté, je veux pouvoir recevoir des notifications pour me rappeler de préparer les ingrédients pour mes prochains repas.](https://github.com/Zwarmex/Project-dev-3/issues/19)
-### [[US-18]En tant qu'utilisateur connecté, je veux pouvoir découvrir des recettes en fonction de mes restrictions alimentaires.](https://github.com/Zwarmex/Project-dev-3/issues/20)
+
 
