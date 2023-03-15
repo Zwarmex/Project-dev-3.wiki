@@ -88,7 +88,16 @@ Cela nous donne plus de liberté pour concevoir notre application selon nos beso
 
 3. Organisation du code
 
-[Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
+Le dossier public contient le fichier index.html ainsi que le fichier manifest.json et le fichier robots.txt. L'index.html est le point d'entrée de l'application et contient une div avec l'ID "root" qui est utilisée pour injecter l'application React. Le fichier manifest.json contient des informations sur l'application telles que son nom, son icône, etc. Le fichier robots.txt est utilisé pour indiquer aux robots d'exploration web comment naviguer sur le site.
+
+Le dossier src est le dossier principal de l'application frontend et contient tous les fichiers sources. Le dossier src est organisé en plusieurs sous-dossiers qui ont chacun une fonction spécifique.
+
+Le dossier components contient tous les composants de l'application qui sont réutilisables. Chaque composant est un fichier qui contient une classe ou une fonction React qui définit l'apparence et le comportement du composant.
+
+Le dossier pages contient toutes les pages de l'application, chaque page étant un composant qui contient tous les autres composants nécessaires à la page. Par exemple, la page HomePage contiendra le composant Navbar, le composant Banner, le composant Features, etc.
+
+Le dossier assets contient tous les fichiers nécessaires à la conception de l'application tels que  les images, etc.
+
 
 4. Apparence
 
