@@ -23,6 +23,12 @@ le frontend et backend.
 
 [Architecture du backend](https://github.com/Zwarmex/Project-dev-3)
 
+Notre backend est organisé de la manière suivante : nous avons un dossier "src" contenant un fichier "App.js" qui est le point d'entrée de notre application backend. Les fichiers backend sont répartis dans différents dossiers en fonction de leur rôle dans l'application.
+
+Dans le dossier "pages", nous avons des fichiers "index.js" qui exportent différents composants de pages, tels que la page de connexion ("LoginPage"), la page de marché ("MarketPage"), la page d'accueil ("HomePage"), la page de roue de la fortune ("WheelPage") et la page de calendrier ("CalendarPage"). Les fichiers "index.js" dans les dossiers "containers" et "components" suivent le même modèle que celui décrit pour le dossier "pages". 
+
+Ces fichiers exportent des composants React qui sont utilisés par le frontend pour interagir avec le backend. Nous avons également des fichiers backend dans d'autres dossiers, tels que "containers" et "components", qui fournissent des fonctionnalités supplémentaires pour l'application.
+
 3. Diagramme de classes UML
 
 ![image](https://user-images.githubusercontent.com/92597536/223971524-8f32bf8f-8341-4b66-a270-eb74270859ee.png)
