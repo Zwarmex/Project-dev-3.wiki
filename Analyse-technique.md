@@ -31,8 +31,6 @@ Ces fichiers exportent des composants React qui sont utilisés par le frontend p
 
 3. Diagramme de classes UML
 
-![image](https://user-images.githubusercontent.com/92597536/223971524-8f32bf8f-8341-4b66-a270-eb74270859ee.png)
-
 Notre application comprend trois classes UML : la première classe est la classe "Users" qui représente les utilisateurs de l'application. Elle contient les attributs suivants : nom, prénom et capacité.
 
 La deuxième classe est la classe "Recipes" qui représente les recettes de cuisine. Elle contient les attributs suivants : nom, étapes, nombre de personnes, temps et difficulté. Cette classe est liée à la classe "Users" car chaque utilisateur peut ajouter une recette à ses favoris. De plus, la classe "Recipes" est également liée à la classe "Ingredients" car chaque recette contient des ingrédients.
@@ -67,7 +65,9 @@ Express remplit nos besoins en terme de rapidité et simplicité car notre proje
 
 [Schémas EA / Relationnel de la DB]
 [Texte expliquant les diagrammes et justifiant les choix de conception]
+![image](https://user-images.githubusercontent.com/92597536/227743434-24518b4e-c7dc-4f23-9f78-b498635ca4ba.png)
 
+Les recettes et les utilisateurs sont les deux tables centrales de la base de données. Les recettes ont une catégorie (dessert, repas, etc.) et des ingrédients (œuf, lait, etc.). Les utilisateurs peuvent avoir des amis, aimer les recettes et écrire des textes sur les recettes.
 
 # Frontend 
 
