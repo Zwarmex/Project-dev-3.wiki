@@ -135,8 +135,8 @@ Les test end-to-end visant à valider le fonctionnement global du site internet,
 Cependant voici un exemple du tableau sur lequel nous nous basons pour effectuer la validation de la connexion en end-to-end 
 ![tableau 4](https://user-images.githubusercontent.com/92713802/233208479-6373de88-4b7f-4216-ae79-cc3b4cdd072e.png)
 
+Et le code de testing associé
 ``` javascript
-
 describe('Test end-to-end pour la gestion du profil utilisateur', () => {
   it('Modification des informations de profil', () => {
     // Connexion
