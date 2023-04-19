@@ -51,7 +51,7 @@ describe('LoginPage component', () => {
 #Connexion 
 ``` javascript
 // Importer la fonction de connexion à tester
-const { connectUser } = require('./monFichierDeConnexion');
+const { Connection} = require('LoginPage');
 
 // Décrire le test
 describe('Test de connexion d\'un utilisateur', () => {
@@ -62,7 +62,7 @@ describe('Test de connexion d\'un utilisateur', () => {
     const password = 'motDePasse123';
 
     // Exécuter la fonction à tester
-    const result = connectUser(username, password);
+    const result = Connection(username, password);
 
     // Sortie attendue
     const expectedOutput = {
