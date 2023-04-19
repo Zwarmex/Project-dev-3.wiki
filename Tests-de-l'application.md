@@ -178,18 +178,18 @@ Les différents codes et tableaux utilisés pour les US personnels seront affich
 
 ## Julien Pollart
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+Bilan personnel de la réalisation des tests de l'US implémentée.
 (https://github.com/Zwarmex/Project-dev-3/issues/5)
 
 ## Samuel Lambert
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+Bilan personnel de la réalisation des tests de l'US implémentée.
 (https://github.com/Zwarmex/Project-dev-3/issues/21)
 ## Mosbah El-Ajmi
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+Bilan personnel de la réalisation des tests de l'US implémentée.
 (https://github.com/Zwarmex/Project-dev-3/issues/18)
 ## Gaëtan Crabeels
 
-[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+Bilan personnel de la réalisation des tests de l'US implémentée.
 (https://github.com/Zwarmex/Project-dev-3/issues/4)
