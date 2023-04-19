@@ -107,7 +107,7 @@ Nous avons effectué quelques tests d'intégration à ce jour, notemment pour v�
 Il suit la même base de raisonnement que les tests unitaires mais avec un spectre plus large.
 
 Voici également un exemple visant à tester la réception d'une requête à notre API via l'endpoint "Marketplace"
-![tableau 5](https://user-images.githubusercontent.com/92713802/233210186-60284e21-2523-4131-b0c1-7e4f630528c6.png)
+![tableau 5](https://user-images.githubusercontent.com/92713802/233210437-933ccd79-f686-41d8-9c39-98b1cdea82b2.png)
 ``` javascript
 import React from 'react';
 import { mount } from 'enzyme';
