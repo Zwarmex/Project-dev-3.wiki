@@ -1,8 +1,19 @@
 # Présentation globale des tests
 
-[Méthodologie globale, liste des types de test (unitaire, intégration, ...), et pour chacun, quelle technologie de test a été utilisée + justification]
+Comme expliqué précédemment, le projet est codé en React.<br>
+
+Pour effectuer nos différents tests (unitaires, d'intégration), nous avons utilisé Jest qui nous permet d'utiliser l'assertion, la simulation ou le mocking de service afin de tester si nos fonctionnalités répondent bien à nos attentes pendant le développement du projet.<br>
 
 ## Tests unitaires : Bilan
+Nous avons procédé à un test unitaire pour chacun de nos 5 premiers components React afin de s'assurer de notre qualité de code et avons repris ses bases pour les suivants une fois que ceux-ci répondaient bien à nos attentes et confirmaient bien le bon fonctionnement du component en cqu. <br>
+
+Les valeurs d'input ont été choisies de manière à couvrir un maximum de cas pratiques, que ce soit par la restriction des champs utilisateurs ou par l'écriture code pour la gestion d'erreur afin d'éviter tout bug dans le programme.
+
+
+
+
+
+Les tableaux sont construits sur base 
 
 [A indiquer : 
 - le nombre de test, 
