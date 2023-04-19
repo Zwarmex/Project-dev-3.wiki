@@ -44,7 +44,7 @@ describe('SignupForm component', () => {
     });
   });
 });
-
+```
 
 
 ## Tests d'intégration : Bilan 
