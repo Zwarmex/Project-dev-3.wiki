@@ -15,6 +15,36 @@ Les tableaux sont construits sur base d'un exemple de l'input attendu, son type 
 
 Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de l'application (Inscription, Connexion, requête API et endpoint, etc..) mais nous continuerons d'en développer jusqu'à la fin du développement
 
+Voici des exemples des tests unitaires pratiqués: <br>
+
+```React 
+import React from 'react';
+import { render, fireEvent } from '@testing-library/react';
+import SignupForm from './SignupForm';
+
+describe('SignupForm component', () => {
+  it('should submit the form with user data', () => {
+    const mockSubmit = jest.fn();
+    const { getByTestId } = render(<SignupForm onSubmit={mockSubmit} />);
+    const nameInput = getByTestId('name-input');
+    const emailInput = getByTestId('email-input');
+    const passwordInput = getByTestId('password-input');
+    const submitButton = getByTestId('submit-button');
+
+    fireEvent.change(nameInput, { target: { value: 'John Doe' } });
+    fireEvent.change(emailInput, { target: { value: 'john.doe@example.com' } });
+    fireEvent.change(passwordInput, { target: { value: 'P@ssword123' } });
+    fireEvent.click(submitButton);
+
+    expect(mockSubmit).toHaveBeenCalledTimes(1);
+    expect(mockSubmit).toHaveBeenCalledWith({
+      name: 'John Doe',
+      email: 'john.doe@example.com',
+      password: 'P@ssword123',
+    });
+  });
+});
+
 
 
 ## Tests d'intégration : Bilan 
