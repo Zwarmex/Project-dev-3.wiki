@@ -6,7 +6,7 @@ Nous faisons analyser notre code pour bien vérifier qu'il respecte les conventi
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
-MVP: 
+## MVP: 
 * -Création d'un frontend sommaire de la page d'accueil et page "home"
 * -Concertation avec les clients sur les choix esthétiques et adaptations en fonction de ceux-ci
 
