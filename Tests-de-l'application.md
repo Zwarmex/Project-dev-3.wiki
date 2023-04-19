@@ -11,6 +11,7 @@ Les valeurs d'input ont été choisies de manière à couvrir un maximum de cas 
 
 
 
+![Tableaux](https://user-images.githubusercontent.com/92713802/233200660-136ecd3f-fa71-495a-a6bf-2af4216ddad5.png)
 
 
 Les tableaux sont construits sur base d'un exemple de l'input attendu, son type avec ensuite l'output attendu et son type
