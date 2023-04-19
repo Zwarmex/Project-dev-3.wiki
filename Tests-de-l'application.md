@@ -15,6 +15,7 @@ Les valeurs d'input ont été choisies de manière à couvrir un maximum de cas 
 
 Les tableaux sont construits sur base d'un exemple de l'input attendu, son type avec ensuite l'output attendu et son type
 ![Tableaux](https://user-images.githubusercontent.com/92713802/233199737-72deaa93-f071-430b-ab3c-d0a53dba2e74.png)
+![Tableaux](https://user-images.githubusercontent.com/92713802/233200046-4bfa0b0f-b3a6-4bdd-badf-b9f5429985be.png)
 
 [A indiquer : 
 - le nombre de test, 
