@@ -104,7 +104,6 @@ describe('Test de connexion d\'un utilisateur', () => {
 ## Tests d'intégration : Bilan 
 
 Nous avons effectué quelques tests d'intégration à ce jour, notemment pour vérifier la réception des données de notre base de données via notre API et que celles-ci s'affichent bien sur notre MarketPlace du site web.<br>
-
 Il suit la même base de raisonnement que les tests unitaires mais avec un spectre plus large.
 ![tableau 2](https://user-images.githubusercontent.com/92713802/233206462-20f4b166-e5f2-468e-bcd6-27c5a90c8908.png)<br>
 
