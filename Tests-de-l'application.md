@@ -134,39 +134,37 @@ describe('Marketplace', () => {
 Les test end-to-end visant à valider le fonctionnement global du site internet, nous en possédons moins car toutes les fonctionnalités du site ne sont pas encore finalisées. 
 
 Cependant voici un exemple du tableau sur lequel nous nous basons pour effectuer la validation de la connexion en end-to-end 
-![tableau 3](https://user-images.githubusercontent.com/92713802/233207216-ecd95acf-eed9-4d6c-8532-a4ae0919013d.png)
+![tableau 4](https://user-images.githubusercontent.com/92713802/233208479-6373de88-4b7f-4216-ae79-cc3b4cdd072e.png)
 
 ``` javascript
 
-describe('Test de connexion', () => {
-  it('Connexion avec des informations de connexion valides', () => {
+describe('Test end-to-end pour la gestion du profil utilisateur', () => {
+  it('Modification des informations de profil', () => {
+    // Connexion
     cy.visit('/login')
-
-    // Saisie des informations de connexion
     cy.get('input[name=username]').type('monnomutilisateur')
     cy.get('input[name=password]').type('monmotdepasse')
-
-    // Clique sur le bouton de connexion
     cy.get('button[type=submit]').click()
 
-    // Vérification de la redirection
-    cy.url().should('eq', 'https://recipe-s-app.web.app/marketplace')
-  })
+    // Accès à la page de profil
+    cy.visit('/profile')
 
-  it('Connexion avec des informations de connexion invalides', () => {
-    cy.visit('/login')
+    // Modification des informations de profil
+    cy.get('input[name=firstname]').clear().type('Mon nouveau prénom')
+    cy.get('input[name=lastname]').clear().type('Mon nouveau nom')
+    cy.get('input[name=email]').clear().type('monnouveaumail@example.com')
 
-    // Saisie des informations de connexion
-    cy.get('input[name=username]').type('monnomutilisateur')
-    cy.get('input[name=password]').type('mauvaismotdepasse')
-
-    // Clique sur le bouton de connexion
+    // Sauvegarde des modifications
     cy.get('button[type=submit]').click()
 
-    // Vérification de l'affichage du message d'erreur
-    cy.get('.error-message').should('be.visible')
+    // Vérification que les modifications ont bien été sauvegardées
+    cy.visit('/profile')
+    cy.get('input[name=firstname]').should('have.value', 'Mon nouveau prénom')
+    cy.get('input[name=lastname]').should('have.value', 'Mon nouveau nom')
+    cy.get('input[name=email]').should('have.value', 'monnouveaumail@example.com')
   })
 })
+
 ``` 
 
 ## Bilan général des tests
