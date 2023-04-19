@@ -106,9 +106,9 @@ describe('Test de connexion d\'un utilisateur', () => {
 Nous avons effectué quelques tests d'intégration à ce jour, notemment pour vérifier la réception des données de notre base de données via notre API et que celles-ci s'affichent bien sur notre MarketPlace du site web.<br>
 
 Il suit la même base de raisonnement que les tests unitaires mais avec un spectre plus large. <br>
-![tableau 2](https://user-images.githubusercontent.com/92713802/233206462-20f4b166-e5f2-468e-bcd6-27c5a90c8908.png)
+![tableau 2](https://user-images.githubusercontent.com/92713802/233206462-20f4b166-e5f2-468e-bcd6-27c5a90c8908.png)<br>
 
-
+Voici également un exemple visant à tester la réception d'une requête à notre API via l'endpoint "Marketplace"
 
 ``` javascript
 import React from 'react';
@@ -132,8 +132,43 @@ describe('Marketplace', () => {
 
 
 ## Tests end-to-end : Bilan 
+Les test end-to-end visant à valider le fonctionnement global du site internet, nous en possédons moins car toutes les fonctionnalités du site ne sont pas encore finalisées. 
 
-[Idem] 
+Cependant voici un exemple du tableau sur lequel nous nous basons pour effectuer la validation de la connexion en end-to-end 
+![tableau 3](https://user-images.githubusercontent.com/92713802/233207216-ecd95acf-eed9-4d6c-8532-a4ae0919013d.png)
+
+``` javascript
+
+describe('Test de connexion', () => {
+  it('Connexion avec des informations de connexion valides', () => {
+    cy.visit('/login')
+
+    // Saisie des informations de connexion
+    cy.get('input[name=username]').type('monnomutilisateur')
+    cy.get('input[name=password]').type('monmotdepasse')
+
+    // Clique sur le bouton de connexion
+    cy.get('button[type=submit]').click()
+
+    // Vérification de la redirection
+    cy.url().should('eq', 'https://recipe-s-app.web.app/marketplace')
+  })
+
+  it('Connexion avec des informations de connexion invalides', () => {
+    cy.visit('/login')
+
+    // Saisie des informations de connexion
+    cy.get('input[name=username]').type('monnomutilisateur')
+    cy.get('input[name=password]').type('mauvaismotdepasse')
+
+    // Clique sur le bouton de connexion
+    cy.get('button[type=submit]').click()
+
+    // Vérification de l'affichage du message d'erreur
+    cy.get('.error-message').should('be.visible')
+  })
+})
+``` 
 
 ## Bilan général des tests
 
