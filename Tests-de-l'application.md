@@ -170,13 +170,26 @@ describe('Test end-to-end pour la gestion du profil utilisateur', () => {
 
 ## Bilan général des tests
 
-[Analyse de la qualité de la validation du projet]
+Pour l'instant les différents tests se voient satisfaisants mais il manque encore quelques points dans la sécurité que nous devrons renforcer ainsi que dans le testing du système d'amitié.
 
 # Tests individuels
 
-## Etudiant 1
+Les différents codes et tableaux utilisés pour les US personnels seront affichées dans la description détaillée des US perso
+
+## Julien Pollart
 
 [Bilan personnel de la réalisation des tests de l'US implémentée. ]
-[Lien vers le code de test produit par l'étudiant]
-[Tableau de valeurs input/output utilisés pour chaque test]
+(https://github.com/Zwarmex/Project-dev-3/issues/5)
 
+## Samuel Lambert
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+(https://github.com/Zwarmex/Project-dev-3/issues/21)
+## Mosbah El-Ajmi
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+(https://github.com/Zwarmex/Project-dev-3/issues/18)
+## Gaëtan Crabeels
+
+[Bilan personnel de la réalisation des tests de l'US implémentée. ]
+(https://github.com/Zwarmex/Project-dev-3/issues/4)
