@@ -25,9 +25,9 @@ import { render, fireEvent } from '@testing-library/react';
 import LoginPage from './LoginPage';
 
 describe('LoginPage component', () => {
-  it('should submit the form with user data', () => {
+  it('Envoie les données du formulaire pour validation de l'inscription du nouvel utilisateur', () => {
     const mockSubmit = jest.fn();
-    const { getByTestId } = render(<SignupForm onSubmit={mockSubmit} />);
+    const { getByTestId } = render(<LoginPage onSubmit={mockSubmit} />);
     const nameInput = getByTestId('name-input');
     const emailInput = getByTestId('email-input');
     const passwordInput = getByTestId('password-input');
