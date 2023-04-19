@@ -17,12 +17,14 @@ Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de
 
 Voici des exemples des tests unitaires pratiqués: <br>
 
-```React 
+#Inscription
+
+``` javascript
 import React from 'react';
 import { render, fireEvent } from '@testing-library/react';
-import SignupForm from './SignupForm';
+import LoginPage from './LoginPage';
 
-describe('SignupForm component', () => {
+describe('LoginPage component', () => {
   it('should submit the form with user data', () => {
     const mockSubmit = jest.fn();
     const { getByTestId } = render(<SignupForm onSubmit={mockSubmit} />);
