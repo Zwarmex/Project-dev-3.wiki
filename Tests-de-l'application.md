@@ -103,7 +103,32 @@ describe('Test de connexion d\'un utilisateur', () => {
 
 ## Tests d'intégration : Bilan 
 
-[Idem]
+Nous avons effectué quelques tests d'intégration à ce jour, notemment pour vérifier la réception des données de notre base de données via notre API et que celles-ci s'affichent bien sur notre MarketPlace du site web.<br>
+
+Il suit la même base de raisonnement que les tests unitaires mais avec un spectre plus large. <br>
+![Tableaux](https://user-images.githubusercontent.com/92713802/233206109-cb0a2802-dfaf-4749-b0c2-31e469afa81c.png)
+
+
+
+``` javascript
+import React from 'react';
+import { mount } from 'enzyme';
+import Marketplacefrom './Marketplace';
+
+describe('Marketplace', () => {
+  let wrapper;
+
+  beforeAll(async () => {
+    const response = await fetch('https://recipe-s-app.web.app/Marketplace');
+    const data = await response.json();
+    wrapper = mount(<Marketplace recipe={data} />);
+  });
+
+  it('Renvoie la liste des recettes stockées', () => {
+    expect(wrapper.find('li')).toHaveLength(data.length);
+  });
+});
+```
 
 
 ## Tests end-to-end : Bilan 
