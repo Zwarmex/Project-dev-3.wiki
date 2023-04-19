@@ -147,7 +147,7 @@ describe('Test end-to-end pour la gestion du profil utilisateur', () => {
     cy.get('button[type=submit]').click()
 
     // Accès à la page de profil
-    cy.visit('/profile')
+    cy.visit('/profil')
 
     // Modification des informations de profil
     cy.get('input[name=firstname]').clear().type('Mon nouveau prénom')
@@ -158,7 +158,7 @@ describe('Test end-to-end pour la gestion du profil utilisateur', () => {
     cy.get('button[type=submit]').click()
 
     // Vérification que les modifications ont bien été sauvegardées
-    cy.visit('/profile')
+    cy.visit('/profil')
     cy.get('input[name=firstname]').should('have.value', 'Mon nouveau prénom')
     cy.get('input[name=lastname]').should('have.value', 'Mon nouveau nom')
     cy.get('input[name=email]').should('have.value', 'monnouveaumail@example.com')
