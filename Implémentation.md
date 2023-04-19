@@ -32,7 +32,7 @@ En fonction des besoins du clients, le front a du être changé pour mieux corre
 
 ## Bugs résiduels / dette technique
 
-[Description des éventuels "éléments défecteux" identifiés, à corriger dans des versions ultérieures. Pointez éventuellement vers les "issues" de votre repo si ces dernières sont claires et bien organisées.]
+Encore à compléter
 
 # Bilan des implémentations individuelles d'US
 
