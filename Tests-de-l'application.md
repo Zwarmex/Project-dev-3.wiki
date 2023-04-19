@@ -108,7 +108,6 @@ Il suit la même base de raisonnement que les tests unitaires mais avec un spect
 
 Voici également un exemple visant à tester la réception d'une requête à notre API via l'endpoint "Marketplace"
 ![tableau 5](https://user-images.githubusercontent.com/92713802/233210186-60284e21-2523-4131-b0c1-7e4f630528c6.png)
-
 ``` javascript
 import React from 'react';
 import { mount } from 'enzyme';
