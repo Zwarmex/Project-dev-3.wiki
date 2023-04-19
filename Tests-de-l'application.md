@@ -10,20 +10,12 @@ Nous avons procédé à un test unitaire pour chacun de nos 5 premiers component
 Les valeurs d'input ont été choisies de manière à couvrir un maximum de cas pratiques, que ce soit par la restriction des champs utilisateurs ou par l'écriture code pour la gestion d'erreur afin d'éviter tout bug dans le programme.
 
 
-
-
-
-
 Les tableaux sont construits sur base d'un exemple de l'input attendu, son type avec ensuite l'output attendu et son type
 ![Tableaux](https://user-images.githubusercontent.com/92713802/233200660-136ecd3f-fa71-495a-a6bf-2af4216ddad5.png)
 
-[A indiquer : 
-- le nombre de test, 
-- la méthodologie pour le choix des valeurs d'input, 
-- les tableaux input/output utilisés pour construire les tests 
-- si possible la couverture des tests concernés.  
-- Le lien vers le code des tests en question
-]
+Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de l'application (Inscription, Connexion, requête API et endpoint, etc..) mais nous continuerons d'en développer jusqu'à la fin du développement
+
+
 
 ## Tests d'intégration : Bilan 
 
