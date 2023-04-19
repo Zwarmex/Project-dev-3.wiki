@@ -106,7 +106,7 @@ describe('Test de connexion d\'un utilisateur', () => {
 Nous avons effectué quelques tests d'intégration à ce jour, notemment pour vérifier la réception des données de notre base de données via notre API et que celles-ci s'affichent bien sur notre MarketPlace du site web.<br>
 
 Il suit la même base de raisonnement que les tests unitaires mais avec un spectre plus large. <br>
-![Tableaux](https://user-images.githubusercontent.com/92713802/233206109-cb0a2802-dfaf-4749-b0c2-31e469afa81c.png)
+![tableau 2](https://user-images.githubusercontent.com/92713802/233206329-0e70fe92-84e3-4c41-89fd-84d8bf38e256.png)
 
 
 
