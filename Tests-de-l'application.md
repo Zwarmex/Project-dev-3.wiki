@@ -17,7 +17,7 @@ Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de
 
 Voici des exemples des tests unitaires pratiqués: <br>
 
-#Inscription
+## Inscription
 
 ``` javascript
 import React from 'react';
@@ -48,7 +48,7 @@ describe('LoginPage component', () => {
 });
 ```
 
-#Connexion 
+## Connexion 
 ``` javascript
 // Importer la fonction de connexion à tester
 const { Connection} = require('LoginPage');
