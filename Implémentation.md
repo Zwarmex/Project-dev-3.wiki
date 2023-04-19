@@ -1,16 +1,34 @@
 # Qualité du code
 
-[Explication des conventions de codage, description des outils de "linting" et de tout ce qui a été mis en place pour s'assurer de la qualité du code produit.]
+Le groupe utilisant Visual Code Studio, nous utilisons chacun des outils de linting différents mais nous restons sur une base commune grâce à ESLint.
+Nous faisons analyser notre code pour bien vérifier qu'il respecte les conventions de codage grâce à des outils comme ChatGPT,Prettier et Stylelint.
 
 # Bilan global de la réalisation
 
 ## Historique des fonctionnalités
 
-[Descriptions des fonctionnalités réalisées aux différentes étapes du projet (ex : MVP, sprint 1, ...), type "release notes"]
+MVP: -Création d'un frontend sommaire de la page d'accueil et page "home"
+     -Concertation avec les clients sur les choix esthétiques et adaptations en fonction de ceux-ci
+
+Sprint 1 : -Création d'une page de login/inscription/mot de passe oublié
+           -Mise en place de la Navbar pour le marketplace
+
+Sprint 2 : -Création du carroussel en front afin de naviguer entre les différentes recettes
+           -Création des pages "About us" , "Contact us" ainsi que concertation avec le client pour leur contenu
+
+Sprint 3 : -Mise en place des différents chemins endpoints grâce à une API express
+           -Simulation de réception et affichage de données grâce à du hardcoding
+
+Sprint 4 : -Création d'une base de données sur Firebase et association de celles-ci avec le site
+           -Mise en place d'un traitement et d'un affichage de ces données dans le carroussel.
+
+Sprint 5 : -Changement du fournisseur de base de données en adoptant Azure par soucis de structure dans les données (Nosql)
+           -Perfectionnement de l'esthétique et début de création des fonctions de Calendriers de courses/recettes de la semaine.
+
 
 ## Historique de conception
 
-[Explications de l'évolution éventuelle des choix de conception au cours du projet.  Par ex : Changement d'architecture, modification de certains choix technologiques, refactoring approfondi, ... ]
+En fonction des besoins du clients, le front a du être changé pour mieux correspondre à ce que le client attendait d'un esthétique en lien avec le culinaire, changement de notre hébergeur de notre base de données (Azure à la place de Firebase)
 
 ## Bugs résiduels / dette technique
 
@@ -18,12 +36,16 @@
 
 # Bilan des implémentations individuelles d'US
 
-## Bilan [nom étud. 1]
+## Julien Pollart
 
-[Lien vers la description de l'US implémentée]
+(https://github.com/Zwarmex/Project-dev-3/issues/5)
 
-[Bilan sur ce qui a été réalisé : qualité de la réalisation, difficultés rencontrées,... ]
+## Samuel Lambert
 
-## Bilan [nom étud. 2]
+(https://github.com/Zwarmex/Project-dev-3/issues/21)
+## Mosbah El-Ajmi
 
-... 
+(https://github.com/Zwarmex/Project-dev-3/issues/18)
+## Gaëtan Crabeels
+
+(https://github.com/Zwarmex/Project-dev-3/issues/4)
