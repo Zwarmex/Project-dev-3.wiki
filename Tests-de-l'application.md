@@ -48,6 +48,58 @@ describe('LoginPage component', () => {
 });
 ```
 
+#Connexion 
+``` javascript
+// Importer la fonction de connexion à tester
+const { connectUser } = require('./monFichierDeConnexion');
+
+// Décrire le test
+describe('Test de connexion d\'un utilisateur', () => {
+  // Test de succès de connexion
+  test('Connexion réussie avec un utilisateur valide', () => {
+    // Entrées
+    const username = 'johnDoe';
+    const password = 'motDePasse123';
+
+    // Exécuter la fonction à tester
+    const result = connectUser(username, password);
+
+    // Sortie attendue
+    const expectedOutput = {
+      success: true,
+      message: 'Connexion réussie !',
+      user: {
+        username: 'johnDoe',
+        firstName: 'John',
+        lastName: 'Doe'
+      }
+    };
+
+    // Vérifier la sortie
+    expect(result).toEqual(expectedOutput);
+  });
+
+  // Test de connexion échouée avec un utilisateur invalide
+  test('Connexion échouée avec un utilisateur invalide', () => {
+    // Entrées
+    const username = 'janeDoe';
+    const password = 'mauvaisMotDePasse';
+
+    // Exécuter la fonction à tester
+    const result = connectUser(username, password);
+
+    // Sortie attendue
+    const expectedOutput = {
+      success: false,
+      message: 'Nom d\'utilisateur ou mot de passe incorrect'
+    };
+
+    // Vérifier la sortie
+    expect(result).toEqual(expectedOutput);
+  });
+});
+```
+
 
 ## Tests d'intégration : Bilan 
 
