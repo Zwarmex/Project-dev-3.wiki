@@ -7,23 +7,23 @@ Nous faisons analyser notre code pour bien vérifier qu'il respecte les conventi
 
 ## Historique des fonctionnalités
 
-MVP: -Création d'un frontend sommaire de la page d'accueil et page "home"
-     -Concertation avec les clients sur les choix esthétiques et adaptations en fonction de ceux-ci
+* MVP: -Création d'un frontend sommaire de la page d'accueil et page "home"
+*      -Concertation avec les clients sur les choix esthétiques et adaptations en fonction de ceux-ci
 
-Sprint 1 : -Création d'une page de login/inscription/mot de passe oublié
-           -Mise en place de la Navbar pour le marketplace
+* Sprint 1 : -Création d'une page de login/inscription/mot de passe oublié
+*            -Mise en place de la Navbar pour le marketplace
 
-Sprint 2 : -Création du carroussel en front afin de naviguer entre les différentes recettes
-           -Création des pages "About us" , "Contact us" ainsi que concertation avec le client pour leur contenu
+* Sprint 2 : -Création du carroussel en front afin de naviguer entre les différentes recettes
+*            -Création des pages "About us" , "Contact us" ainsi que concertation avec le client pour leur contenu
 
-Sprint 3 : -Mise en place des différents chemins endpoints grâce à une API express
-           -Simulation de réception et affichage de données grâce à du hardcoding
+* Sprint 3 : -Mise en place des différents chemins endpoints grâce à une API express
+*            -Simulation de réception et affichage de données grâce à du hardcoding
 
-Sprint 4 : -Création d'une base de données sur Firebase et association de celles-ci avec le site
-           -Mise en place d'un traitement et d'un affichage de ces données dans le carroussel.
+* Sprint 4 : -Création d'une base de données sur Firebase et association de celles-ci avec le site
+*            -Mise en place d'un traitement et d'un affichage de ces données dans le carroussel.
 
-Sprint 5 : -Changement du fournisseur de base de données en adoptant Azure par soucis de structure dans les données (Nosql)
-           -Perfectionnement de l'esthétique et début de création des fonctions de Calendriers de courses/recettes de la semaine.
+* Sprint 5 : -Changement du fournisseur de base de données en adoptant Azure par soucis de structure dans les données (Nosql)
+*            -Perfectionnement de l'esthétique et début de création des fonctions de Calendriers de courses/recettes de la semaine.
 
 
 ## Historique de conception
