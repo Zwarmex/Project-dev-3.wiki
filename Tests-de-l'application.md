@@ -16,7 +16,7 @@ Les tableaux sont construits sur base d'un exemple de l'input attendu, son type 
 
 ![Tableaux](https://user-images.githubusercontent.com/92713802/233200660-136ecd3f-fa71-495a-a6bf-2af4216ddad5.png)
 
-Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de l'application (Inscription, Connexion, requête API et endpoint, etc..) mais nous continuerons d'en développer jusqu'à la fin du développement
+Pour l'instant les tests unitaires couvrent l'ensemble des processus de bases de l'application (Inscription, Connexion, requête API et endpoint, etc..) mais nous continuerons d'en créer jusqu'à la fin du développement
 
 Voici des exemples des tests unitaires pratiqués: <br>
 
