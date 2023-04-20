@@ -2,7 +2,7 @@
 
 Comme expliqué précédemment, le projet est codé en React.<br>
 
-Pour effectuer nos différents tests (unitaires, d'intégration), nous avons utilisé Jest qui nous permet d'utiliser l'assertion, la simulation ou le mocking de service afin de tester si nos fonctionnalités répondent bien à nos attentes pendant le développement du projet.<br>
+Pour effectuer nos différents tests (unitaires, d'intégration), nous avons utilisé Jest et enzyme qui nous permet d'utiliser l'assertion, la simulation ou le mocking de service afin de tester si nos fonctionnalités répondent bien à nos attentes pendant le développement du projet.<br>
 
 ## Tests unitaires : Bilan
 Nous avons procédé à un test unitaire pour chacun de nos 5 premiers components React afin de s'assurer de notre qualité de code et avons repris ses bases pour les suivants une fois que ceux-ci répondaient bien à nos attentes et confirmaient bien le bon fonctionnement du component en cours. <br>
