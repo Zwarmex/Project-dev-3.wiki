@@ -4,10 +4,10 @@
 
 | Nom            | Pseudo Github | US décrite |  US implémentée |
 | -------------- | ------------- | ---------- | --------------- |
-| Samuel Lambert | Samaze123     | [Lien US]  | [Lien US]       |
-| Julien Pollart | Zwarmex       | [Lien US]  | [Lien US]       |
-| Gaëtan Crabeels| Hellisse      | [Lien US]  | [Lien US]       |
-| Mosbah El-Ajmi   | Mosbah-El-Ajmi      | [Lien US]  | [Lien US]       |
+| Samuel Lambert | Samaze123     | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/21)  | [Lien US]       |
+| Julien Pollart | Zwarmex       | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/5)  | [Lien US]       |
+| Gaëtan Crabeels| Hellisse      | [[Lien US] ](https://github.com/Zwarmex/Project-dev-3/issues/4) | [Lien US]       |
+| Mosbah El-Ajmi   | Mosbah-El-Ajmi      | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/18)  | [Lien US]       |
 
 ## Description du projet
 
