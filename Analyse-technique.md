@@ -49,7 +49,17 @@ Nous avons décidé de choisir Node.js comme API en utilisant son module Express
 
 Express remplit nos besoins en terme de rapidité et simplicité car notre projet ne comportera pas de requête complexe nécessitant des modules plus complémentaires.
 
-[Lien vers la liste des endpoints documentés](https://github.com/EphecLLN/Dev-Web-2022/wiki/Documentation-de-l'API)
+[Lien vers la liste des endpoints](https://github.com/Zwarmex/Project-dev-3/blob/master/client/src/App.js)
+* GET /api/recipes: récupère toutes les recettes depuis la base de données
+* POST /api/recipes: ajoute une nouvelle recette à la base de données
+* GET /api/recipes/:id: récupère une recette en particulier à partir de son identifiant
+* PUT /api/recipes/:id: met à jour une recette existante dans la base de données à partir de son identifiant
+* DELETE /api/recipes/:id: supprime une recette de la base de données à partir de son identifiant
+* GET /api/recipes/:id/comments: récupère tous les commentaires associés à une recette à partir de l'identifiant de la recette
+* POST /api/recipes/:id/comments: ajoute un commentaire à une recette à partir de l'identifiant de la recette
+* DELETE /api/recipes/:id/comments/:commentId: supprime un commentaire associé à une recette à partir de l'identifiant de la recette et de l'identifiant du commentaire.
+
+Il est donc généralement nécéssaire d'avoir deux paramètres, l'ID de la recette et parfois même celle de l'user.
 
 # Base de données : Firebase
 
