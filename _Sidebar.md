@@ -12,7 +12,7 @@
 3. [Analyse technique](https://github.com/Zwarmex/Project-dev-3/wiki/Analyse-technique)
    - [Backend (+ API et DB)](https://github.com/Zwarmex/Project-dev-3/wiki/Analyse-technique#backend)
    - [Frontend](https://github.com/Zwarmex/Project-dev-3/wiki/Analyse-technique#frontend)
-   - [API](https://github.com/Zwarmex/Project-dev-3/wiki/Analyse-technique#api)
+   - [API](https://github.com/Zwarmex/Project-dev-3/wiki/Analyse-technique#doc)
 
 4. [Implémentation](https://github.com/Zwarmex/Project-dev-3/wiki/Implémentation)
    - [Qualité du code](https://github.com/Zwarmex/Project-dev-3/wiki/Implémentation#qualité-du-code)
