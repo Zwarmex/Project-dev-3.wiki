@@ -6,7 +6,7 @@
 | -------------- | ------------- | ---------- | --------------- |
 | Samuel Lambert | Samaze123     | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/21)  | [Lien US]       |
 | Julien Pollart | Zwarmex       | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/5)  | [Lien US]       |
-| Gaëtan Crabeels| Hellisse      | [[Lien US] ](https://github.com/Zwarmex/Project-dev-3/issues/4) | [Lien US]       |
+| Gaëtan Crabeels| Hellisse      | [[Lien US] ](https://github.com/Zwarmex/Project-dev-3/issues/10) | [Lien US]       |
 | Mosbah El-Ajmi   | Mosbah-El-Ajmi      | [[Lien US]](https://github.com/Zwarmex/Project-dev-3/issues/18)  | [Lien US]       |
 
 ## Description du projet
