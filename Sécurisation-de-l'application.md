@@ -42,8 +42,8 @@ Azure nous propose un interface de monitoring complet nous permettant de voir l'
 Pour cela il suffit d'y accéder en s'identifiant avec le compte administrateur de notre projet.
 
 # Validation de la sécurité
-Grâce à l'utilisation d'Azure, la validation de la sécurité a été passée en revue par Microsoft lui-même, assurant donc la fiabilité de celle-ci.
-De plus notre site sera hébergé en HTTPS.
+Grâce à l'utilisation d'Azure, la validation de la sécurité a été passée en revue par Microsoft lui-même, assurant donc la fiabilité de celle-ci. <br>
+De plus notre site sera hébergé en HTTPS, validant ainsi les normes sécuritaires liées.
 
 
 # Cadre légal
