@@ -2,10 +2,6 @@
 
 ## Biens à protéger
 
-[Quels sont les éléments importants qu'il faut absolument sécuriser? Pourquoi? Réfléchissez chaque fois en termes de disponibilité/confidentialité/intégrité.  Vous devriez au minimum aborder : 
-- Le code, 
-- la DB
-- et le serveur. ]
 
 Les informations sensibles des utilisateurs sont disponibles à tout moment tant que les services sont démarrés, enregistrées sur notre DB et associées à un ID correspondant à l'utilisateur en question, il est important de noter que seul lui et l'administrateur privilégié peuvent accéder à ces informations.
 
@@ -25,7 +21,7 @@ Le côté serveur, hébergé grâce à Azure, profite des différentes sécurit�
 
 
 ## Contre-mesures
-Dans le cadre de notre site web culinaire, nous avons mis en place **différents processus** afin de** sécuriser** notre projet : <br>
+Dans le cadre de notre site web culinaire, nous avons mis en place **différents processus** afin de **sécuriser** notre projet : <br>
 
 1. Tout d'abord les informations des utilisateurs sont soumis à un RGPD que ceux-ci accepte en entrant dans le site sous forme d'un pop-up. <br>
 Cela nous permet d'assurer que le site respecte bien la réglementation propre à l'utilisation des données sensibles des utilisateurs, nous protégeant ainsi d'éventuelles poursuites judiciaires.
