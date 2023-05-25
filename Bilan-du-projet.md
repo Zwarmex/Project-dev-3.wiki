@@ -39,6 +39,6 @@ L'utilisation de GitHub Projects dans notre projet nous a permis de mieux organi
 | Rédaction US  |      15h   |   15h     |  15h  |  15h  |
 | Implem US     |      30h   |     50h  |  30h  | 40h |
 | Tâche techn.  |      10h    |   100h    |  20h  | 50h |
-| Wiki          |      15h   |    0h     |  15h  | 0h |
-| **Total**     |   **100h** | **200h**  |  **115h**  | **145h** |
+| Wiki          |      15h   |    5h     |  15h  | 5h |
+| **Total**     |   **100h** | **205h**  |  **115h**  | **150h** |
 
