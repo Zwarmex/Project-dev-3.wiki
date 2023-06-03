@@ -33,5 +33,4 @@
    - [Bilan de la réalisation](https://github.com/Zwarmex/Project-dev-3/wiki/Bilan-du-projet#bilan-de-la-web-app-réalisée)
    - [Bilan de la collaboration](https://github.com/Zwarmex/Project-dev-3/wiki/Bilan-du-projet#collaboration)
    - [Temps consacré au projet](https://github.com/Zwarmex/Project-dev-3/wiki/Bilan-du-projet#temps-consacré-au-projet)
-   - [Bilans individuels](https://github.com/Zwarmex/Project-dev-3/wiki/Bilan-du-projet#bilans-individuels)
 9. [Bibliographie](https://github.com/Zwarmex/Project-dev-3/wiki/Bibliographie)
